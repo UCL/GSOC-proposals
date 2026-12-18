@@ -26,7 +26,7 @@
 
 *Tell us a bit about yourself*
 
-### Interest in OpenAstronomy
+### Interest in UCL's project
 
 *Why do you want to work with us?*
 

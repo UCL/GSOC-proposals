@@ -1,4 +1,4 @@
-# GSoC proposals for Open Astronomy
+# GSoC proposals for UCL
 
 Welcome to the repository to submit your applications and discuss them with the mentors before the GSoC deadline.
 
@@ -9,8 +9,8 @@ Welcome to the repository to submit your applications and discuss them with the 
 
 ## How to apply
 
-1. Read [our GSoC page](https://openastronomy.org/gsoc/) and the various guides linked there.
-2. Find which project you'd like to work on from the [list of proposed projects](https://openastronomy.org/gsoc/gsoc2026/)
+1. Read [our GSoC page](https://github-pages.ucl.ac.uk/GSOC/) and the various guides linked there.
+2. Find which project you'd like to work on from the [list of proposed projects](https://github-pages.ucl.ac.uk/GSOC/ideas/)
 3. Create a draft of your proposal (the earlier, the better) on this repository (keep **one PR per proposal**)
    - Fork the repository,
    - Clone your fork to your local machine,
@@ -24,4 +24,4 @@ Welcome to the repository to submit your applications and discuss them with the 
 
 ## Acknowledgements
 
-After years trying to use an open review process using the wiki and different platforms, we've followed the [Neuroinformatics Unit approach and copied their process](https://github.com/neuroinformatics-unit/gsoc).
+This is adapted from [Open Astronomy's GSoC process](https://github.com/OpenAstronomy/gsoc-proposals), which it's based on [Neuroinformatics Unit's approach](https://github.com/neuroinformatics-unit/gsoc).
